@@ -1,1 +1,12 @@
 Hello test file
+mkdir its called make a driectory 
+ex : mkdir newfolder
+cat its called view content and create a file also
+ex: cat linux.txt its created 
+and cat linux.txt showing content 
+showing contents
+cat -n linux.txt
+its set the numbers in the content
+tac command its reverse order in file
+ex: tac linux.txt 
+its showing content reverse order
